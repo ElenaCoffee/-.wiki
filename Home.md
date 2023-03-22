@@ -5,7 +5,7 @@
 * [Составила mindmap сервиса “Яндекс Маршруты"](https://drive.google.com/file/d/1KDaKAu2tzn0Of980BJsfXkZ6EfzglIT-/view?usp=sharing)
 * [Выделила КЭ и ГЗ для полей ввода](https://docs.google.com/spreadsheets/d/1lZZlHq3QvQGs_zQic-yoypc2w5SjUsqD9zijJ3PXBHE/edit?usp=sharing)
 * [Составила Блок-схему, которая визуализирует алгоритм выбора скорости транспорта в зависимости от времени начала поездки   ](https://drive.google.com/file/d/1j2KnVtvt7DlK0rgfKaREivKLk3ULVPTD/view?usp=sharing)
-* [Составила таблицу с классами эквивалентности,для  формул расчёта времени и стоимости. Написала тест-кейсы](https://docs.google.com/spreadsheets/d/1lZZlHq3QvQGs_zQic-yoypc2w5SjUsqD9zijJ3PXBHE/edit?usp=sharing)
+* [Составила таблицу с классами эквивалентности, для  формул расчёта времени и стоимости. Написала тест-кейсы на проверку расчёта стоимости поездки и времени пути](https://docs.google.com/spreadsheets/d/1lZZlHq3QvQGs_zQic-yoypc2w5SjUsqD9zijJ3PXBHE/edit?usp=sharing)
 * [Составила чек-лист на верстку формы бронирования](https://docs.google.com/spreadsheets/d/1Ml0w9pGphzdu34CJkUvLpFP5JDF4ma4xvfsEsVBlz3M/edit?usp=sharing)
 * [Работала с DevTools и Charles для эмуляции отсутствующего на бэкенде нового вида транспорта- Аэротакси](https://drive.google.com/drive/folders/1CHjLvqNrUdP3aKrfv1AznXDu5HmaZEcA?usp=sharing)
 * [Составила чек-лист на тестирование нового вида транспорта Аэротакси](https://docs.google.com/spreadsheets/d/1Ml0w9pGphzdu34CJkUvLpFP5JDF4ma4xvfsEsVBlz3M/edit?usp=sharing)
