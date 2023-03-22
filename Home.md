@@ -13,7 +13,7 @@
 
 ## Веб-приложение “Яндекс Самокат”:
 
-* [Разработала Mindmap функциональности формы заказа](https://drive.google.com/file/d/1VldeQgtlgnrj5XP1AKbdK3e9__QjjGao/view?usp=sharingлка)
+* [Разработала Mindmap функциональности формы заказа](https://drive.google.com/file/d/1VldeQgtlgnrj5XP1AKbdK3e9__QjjGao/view?usp=sharing)
 * [Составила чек-лист на валидацию полей формы бронирования, составила чек-лист функциональности экрана “Статус заказа”](https://docs.google.com/spreadsheets/d/1gBUsgZTQNRtLluCht1w4fIXCBAif701MLwXmuE_wKOY/edit?usp=sharing)
 * [Разработала чек-лист для проверок API, протестировала и зафиксировала ошибки в баг-трекере YouTrack](https://docs.google.com/spreadsheets/d/1PciAMyaHAeJk-Cg95_AP6jwGL657xiNfbK-Bv5bC2dE/edit?usp=sharing)
 
