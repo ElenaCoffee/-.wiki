@@ -24,7 +24,7 @@
 ## Android - приложение “Яндекс Метро”:
 
 * [Составила чек-лист для частей продукта, которые коснулись изменения в новой версии](https://docs.google.com/spreadsheets/d/1Rk_SRoqFfo9Hwi5CrxecmpLWUxKWQxX0XIofHYP2YyY/edit?usp=sharing)
-* [  Провела проверки по спроектированной документации и зафиксировала найденные дефекты в баг-трекере YouTrack](https://elenaproshina-qa.youtrack.cloud/projects/27c9897b-c6d6-4167-a128-1606301fe88e?addwidget=%7B%22id%22%3A%22youtrack-issues-list%22%2C%22directive%22%3A%22widget-custom%22%2C%22config%22%3A%7B%22created%22%3A%222022-11-29T09%3A40%3A47.897Z%22%2C%22customWidgetConfig%22%3A%7B%22search%22%3A%22%23%7BSprint%203%7D%20%22%2C%22title%22%3A%22%22%2C%22refreshPeriod%22%3A0%2C%22youTrack%22%3A%7B%22id%22%3A%2294b8ee25-e3f2-4894-960a-5e22cca6f67f%22%2C%22homeUrl%22%3A%22%2F%22%7D%7D%7D%7D)
+* [Провела проверки по спроектированной документации и зафиксировала найденные дефекты в баг-трекере YouTrack](https://elenaproshina-qa.youtrack.cloud/projects/27c9897b-c6d6-4167-a128-1606301fe88e?addwidget=%7B%22id%22%3A%22youtrack-issues-list%22%2C%22directive%22%3A%22widget-custom%22%2C%22config%22%3A%7B%22created%22%3A%222022-11-29T09%3A40%3A47.897Z%22%2C%22customWidgetConfig%22%3A%7B%22search%22%3A%22%23%7BSprint%203%7D%20%22%2C%22title%22%3A%22%22%2C%22refreshPeriod%22%3A0%2C%22youTrack%22%3A%7B%22id%22%3A%2294b8ee25-e3f2-4894-960a-5e22cca6f67f%22%2C%22homeUrl%22%3A%22%2F%22%7D%7D%7D%7D)
 
 ## Веб-сервис “Яндекс Прилавок”:
 
